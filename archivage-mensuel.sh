@@ -1,8 +1,8 @@
 #!/bin/bash
 #Création du répertoire
 MYDATE=$(date "+%Y%m" -d "-30 days")
-REPSOURCE=/home/vicidial/MP3/ #declaration du variable rep qui est le repertoire creer
-REPCIBLE=/home/vicidial/MP3/$MYDATE #declaration du variable rep qui est le repertoire creer
+REPSOURCE=/home/srvvoip/MP3/ #declaration du variable rep qui est le repertoire creer
+REPCIBLE=/home/srvvoip/MP3/$MYDATE #declaration du variable rep qui est le repertoire creer
 REC1=*_$MYDATE*.mp3 #declaration du variable rec qui est la condition du fichier a rechercher
 REC2=$MYDATE*.mp3 #declaration du variable rec qui est la condition du fichier a rechercher
 DEBUG=1
@@ -21,7 +21,7 @@ fi
 if [ -d  $REPCIBLE ] ; then
         echo $REPCIBLE exite
 else
-        mkdir /home/vicidial/MP3/$MYDATE
+        mkdir /home/srvvoip/MP3/$MYDATE
 fi
 
 echo repsource $REPSOURCE
